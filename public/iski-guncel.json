@@ -1,12 +1,8 @@
 {
   "source": "dolulukorani.com (official authority data aggregation)",
   "sourceUrl": "https://www.dolulukorani.com/api/v1/provinces/istanbul/history?days=30",
-  "retrievedAt": "2026-12-02T02:50:02.891876+00:00",
+  "retrievedAt": "2026-12-03T07:38:07.040720+00:00",
   "data": [
-    {
-      "date": "2026-11-03",
-      "fill_rate": 54.2
-    },
     {
       "date": "2026-11-07",
       "fill_rate": 61.9
@@ -106,6 +102,14 @@
     {
       "date": "2026-12-01",
       "fill_rate": 66.8
+    },
+    {
+      "date": "2026-12-02",
+      "fill_rate": 69
+    },
+    {
+      "date": "2026-12-03",
+      "fill_rate": 71.8
     }
   ],
   "attribution": "Kaynak: dolulukorani.com (resmi kurum verilerinden derlenmiştir)"
